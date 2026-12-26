@@ -88,7 +88,7 @@ function build(f: RawFilm) {
   const local = localPoster(f.slug);
 
   if (platform === 'youtube') {
-    embed = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1&color=white&iv_load_policy=3`;
+    embed = `https://www.youtube.com/embed/${id}?autoplay=1&rel=0&playsinline=1&color=white&iv_load_policy=3`;
     posterLarge = `https://i.ytimg.com/vi/${id}/${thumbName[f.thumb ?? 'maxres']}.jpg`;
     posterSmall = `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
     posterFallback = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;

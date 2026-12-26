@@ -279,6 +279,7 @@ if (film.viewsLabel) facts.push([`On ${film.viewsWhere}`, film.viewsLabel, 'view
       iframe.title = 'Video player';
       iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen; clipboard-write; web-share';
       iframe.allowFullscreen = true;
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
       player.replaceChildren(iframe);
       iframe.focus();
     });
