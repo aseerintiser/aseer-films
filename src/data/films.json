@@ -1,9 +1,9 @@
 {
   "_howToAdd": "Copy one entry and change it. url is the link that plays on the site (YouTube is preferred when a film is on both). facebook is an optional second link. date can be YYYY-MM-DD or just YYYY. Views are rough numbers from each platform. Kinds: Travel, Short, Tribute, Teaser, Essay, Digital story, Sports, Campus.",
   "hero": {
-    "reel": ["somewhere-only-we-know", "rangamati-story", "escaping-the-ordinary", "esho-amar-shohore", "kotodure", "keokradong"]
+    "reel": ["eden", "somewhere-only-we-know", "rangamati-story", "escaping-the-ordinary", "esho-amar-shohore", "kotodure", "keokradong"]
   },
-  "selected": ["somewhere-only-we-know", "rangamati-story", "kotodure", "escaping-the-ordinary", "deshantori", "asian-futurism", "esho-amar-shohore"],
+  "selected": ["eden", "somewhere-only-we-know", "rangamati-story", "kotodure", "escaping-the-ordinary", "deshantori", "asian-futurism", "esho-amar-shohore"],
   "chapters": [
     {
       "id": "where-it-started",
@@ -38,6 +38,7 @@
       "title": "Latest films",
       "until": 9999,
       "lines": [
+        "“Nobody gets to stay in Eden. I stayed as long as I could.”",
         "“I made a film, after so long.”",
         "“Not everyone gets to wear the jersey. But some of us are meant to tell the story.”",
         "“Maybe the perfect time never really comes. So I’m choosing now.” That is how Bohrscope began in 2025."
@@ -45,6 +46,22 @@
     }
   ],
   "films": [
+    {
+      "slug": "eden",
+      "title": "Eden",
+      "subtitle": "Nobody Gets to Stay",
+      "url": "https://www.youtube.com/watch?v=8PrmRA7hQlU",
+      "facebook": "https://www.facebook.com/reel/1181561771026712",
+      "date": "2026-12-26",
+      "runtime": 148,
+      "kind": "Travel",
+      "place": "Eight countries across Europe",
+      "accent": "#e6884a",
+      "views": { "youtube": 4 },
+      "logline": "Nobody gets to stay in Eden. I stayed as long as I could.",
+      "notes": "I had to leave all of these places. So I kept two and a half minutes.",
+      "credits": [{ "role": "Music", "name": "Arekta Rock Band, “Eden”" }]
+    },
     {
       "slug": "somewhere-only-we-know",
       "title": "Somewhere Only We Know",
